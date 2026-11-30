@@ -1,0 +1,12 @@
+{
+  "reviewed": 578,
+  "eligible": 578,
+  "selected": 578,
+  "holds": 0,
+  "hold_reasons": {},
+  "expected_new_main_claims": 613,
+  "expected_by_property": {
+    "P959": 578,
+    "P131": 35
+  }
+}
