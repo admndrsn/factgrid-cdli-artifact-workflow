@@ -1,0 +1,12 @@
+{
+  "reviewed": 11,
+  "eligible": 11,
+  "selected": 11,
+  "holds": 0,
+  "hold_reasons": {},
+  "expected_new_main_claims": 24,
+  "expected_by_property": {
+    "P131": 13,
+    "P959": 11
+  }
+}

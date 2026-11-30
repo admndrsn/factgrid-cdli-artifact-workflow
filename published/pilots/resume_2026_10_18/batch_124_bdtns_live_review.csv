@@ -1,0 +1,56 @@
+cdli_id,factgrid_qid,field_name,property,value,qualifier_property,qualifier_value,review_status,live_values
+330624,Q1902368,cdli_id,P692,P330624,,,already_live,P330624
+330624,Q1902368,bdtns_id,P959,001572,,,missing,
+330624,Q1902368,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+330624,Q1902368,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+330624,Q1902368,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+235974,Q894893,cdli_id,P692,P235974,,,already_live,P235974
+235974,Q894893,bdtns_id,P959,009166,,,missing,
+235974,Q894893,research_project,P131,Q1894741,,,missing,Q893818
+235974,Q894893,research_project,P131,Q389597,,,missing,Q893818
+235974,Q894893,research_project,P131,Q393513,,,missing,Q893818
+273436,Q1902353,cdli_id,P692,P273436,,,already_live,P273436
+273436,Q1902353,bdtns_id,P959,170247,,,missing,
+273436,Q1902353,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+273436,Q1902353,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+273436,Q1902353,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+275054,Q1902358,cdli_id,P692,P275054,,,already_live,P275054
+275054,Q1902358,bdtns_id,P959,170513,,,missing,
+275054,Q1902358,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+275054,Q1902358,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+275054,Q1902358,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+275059,Q1902359,cdli_id,P692,P275059,,,already_live,P275059
+275059,Q1902359,bdtns_id,P959,158723,,,missing,
+275059,Q1902359,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+275059,Q1902359,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+275059,Q1902359,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+390944,Q2010205,cdli_id,P692,P390944,,,already_live,P390944
+390944,Q2010205,bdtns_id,P959,168375,,,missing,
+390944,Q2010205,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+390944,Q2010205,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+390944,Q2010205,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+390950,Q2013684,cdli_id,P692,P390950,,,already_live,P390950
+390950,Q2013684,bdtns_id,P959,168381,,,missing,
+390950,Q2013684,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+390950,Q2013684,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+390950,Q2013684,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+390955,Q2013695,cdli_id,P692,P390955,,,already_live,P390955
+390955,Q2013695,bdtns_id,P959,168386,,,missing,
+390955,Q2013695,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+390955,Q2013695,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+390955,Q2013695,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+429943,Q1902448,cdli_id,P692,P429943,,,already_live,P429943
+429943,Q1902448,bdtns_id,P959,171454,,,missing,
+429943,Q1902448,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+429943,Q1902448,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+429943,Q1902448,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+515099,Q1902456,cdli_id,P692,P515099,,,already_live,P515099
+515099,Q1902456,bdtns_id,P959,193423,,,missing,
+515099,Q1902456,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+515099,Q1902456,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+515099,Q1902456,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
+521777,Q1902457,cdli_id,P692,P521777,,,already_live,P521777
+521777,Q1902457,bdtns_id,P959,197266,,,missing,
+521777,Q1902457,research_project,P131,Q1894741,,,missing,Q389597 | Q393513
+521777,Q1902457,research_project,P131,Q389597,,,already_live,Q389597 | Q393513
+521777,Q1902457,research_project,P131,Q393513,,,already_live,Q389597 | Q393513
