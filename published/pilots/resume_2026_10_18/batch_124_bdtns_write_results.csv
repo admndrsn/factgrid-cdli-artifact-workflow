@@ -1,0 +1,12 @@
+cdli_id,factgrid_qid,artifact_label,write_action,claims_written,claims_skipped,write_status,write_error,label_collision_qid
+235974,Q894893,Cuneiform Artifact P235974,update,4,1,written,,
+273436,Q1902353,Cuneiform Artifact P273436,update,2,3,written,,
+275054,Q1902358,Cuneiform Artifact P275054,update,2,3,written,,
+275059,Q1902359,Cuneiform Artifact P275059,update,2,3,written,,
+330624,Q1902368,Cuneiform Artifact P330624,update,2,3,written,,
+390944,Q2010205,Cuneiform Artifact P390944,update,2,3,written,,
+390950,Q2013684,Cuneiform Artifact P390950,update,2,3,written,,
+390955,Q2013695,Cuneiform Artifact P390955,update,2,3,written,,
+429943,Q1902448,Cuneiform Artifact P429943,update,2,3,written,,
+515099,Q1902456,Cuneiform Artifact P515099,update,2,3,written,,
+521777,Q1902457,Cuneiform Artifact P521777,update,2,3,written,,
